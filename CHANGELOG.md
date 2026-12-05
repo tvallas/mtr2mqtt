@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.13.3 (2026-12-05)
+
+### Bug Fixes
+
+- **deps**: Bump the python-minor-patch group across 1 directory with 6 updates
+  ([`4d97295`](https://github.com/tvallas/mtr2mqtt/commit/4d9729518da80af2892b73af5ce76ec4306a2961))
+
+
 ## v0.13.2 (2026-12-05)
 
 ### Bug Fixes
