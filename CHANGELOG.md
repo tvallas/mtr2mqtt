@@ -2,6 +2,19 @@
 
 <!-- version list -->
 
+## v0.13.2 (2026-12-05)
+
+### Bug Fixes
+
+- **deps**: Bump python
+  ([`6ea79ac`](https://github.com/tvallas/mtr2mqtt/commit/6ea79ac16aeb67f3f1dfc181f018d679a9cb8528))
+
+### Chores
+
+- **deps**: Bump python-semantic-release/python-semantic-release
+  ([`8b287ed`](https://github.com/tvallas/mtr2mqtt/commit/8b287ed4c035617cbf60397eb58a286dfe947ce9))
+
+
 ## v0.13.1 (2026-09-20)
 
 ### Bug Fixes
