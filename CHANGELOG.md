@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.13.4 (2026-12-06)
+
+### Bug Fixes
+
+- **deps**: Update vulnerable release tooling dependencies
+  ([`0123c3e`](https://github.com/tvallas/mtr2mqtt/commit/0123c3e385b29ef8ed13ad217d7abe2a1ac99c54))
+
+
 ## v0.13.3 (2026-12-05)
 
 ### Bug Fixes
