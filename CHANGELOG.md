@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.13.5 (2026-12-09)
+
+### Bug Fixes
+
+- **deps**: Bump pylint
+  ([`fd7d083`](https://github.com/tvallas/mtr2mqtt/commit/fd7d0831b650c8c9b50e206199ce2a91af09ac86))
+
+
 ## v0.13.4 (2026-12-06)
 
 ### Bug Fixes
