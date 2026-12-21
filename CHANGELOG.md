@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.13.6 (2026-12-21)
+
+### Bug Fixes
+
+- **deps**: Bump pyyaml
+  ([`a55a5aa`](https://github.com/tvallas/mtr2mqtt/commit/a55a5aa81a91d01650c8d20fc611dc0fc860a328))
+
+
 ## v0.13.5 (2026-12-09)
 
 ### Bug Fixes
